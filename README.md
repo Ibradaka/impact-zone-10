@@ -1,4 +1,4 @@
-# Impact Zone 10
+# Fun Impact
 
 Application de tir sportif pour cibles C50 : photographie ton carton, l'app trouve les impacts, compte les points et mesure la régularité. Solo ou entre amis.
 
